@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krause Training and Consulting</title>
+<meta name="claude:search" content="A one-page website for a small private firearms instruction business in Summerville, South Carolina. Visitors read about the instructor, compare lesson types and prices, review booking and cancellation terms, and send a lesson request. Dark olive and antique brass with parchment panels and a classic engraved serif, like a printed rate card.">
+<meta name="description" content="Private, beginner-friendly firearms education in Summerville, SC. Individual, couples, family and small-group lessons. Everything included except ammunition.">
+<meta property="og:title" content="Krause Training and Consulting">
+<meta property="og:description" content="Rooted in Faith. Grounded in Experience. Private firearms education in Summerville, SC.">
+<meta property="og:image" content="logo.jpg">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Krause Training and Consulting","url":"https://krausetraining.net","telephone":"+1-732-685-9918","email":"krause@instructor.net","areaServed":"Summerville, South Carolina","address":{"@type":"PostalAddress","addressLocality":"Summerville","addressRegion":"SC","addressCountry":"US"},"slogan":"Rooted in Faith. Grounded in Experience."}
+</script>
+<style>
+/* VOICE: steady, courteous, faith-grounded; a trusted instructor, never tactical.
+   IDEA: the KTC printed rate card and business card, brass-framed, made into a page.
+   PICTURE: the shield logo, large, glowing out of a charcoal field.
+   COLOUR and TYPE: charcoal + olive fields, antique brass accent, parchment panels; Cinzel (Trajan-style) + EB Garamond.
+   LAYOUT: centred crest hero, parchment rate card, olive bands for about/faith, contact card at the end. */
+:root{--ol:#4B5D3A;--br:#B08D57;--brl:#D4B47C;--pa:#E8DEC7;--pa2:#F3ECDC;--ch:#2B2B2B;--nt:#12110D;--ink:#2B2B2B;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--pa);color:var(--ink);font:18px/1.6 "EB Garamond",Garamond,Georgia,serif;overflow-x:clip}
+h1,h2,h3,.cz{font-family:Cinzel,"Trajan Pro",Georgia,serif;font-weight:600;line-height:1.12;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px);text-align:center}
+h3{font-size:19px}
+p{margin:0 0 .8em}
+a{color:inherit}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.rule{display:flex;align-items:center;gap:14px;justify-content:center;color:var(--br);margin:14px auto 26px;max-width:420px}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:currentColor;opacity:.8}
+.lede{text-align:center;max-width:640px;margin:0 auto 34px;font-size:19px}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:rgba(18,17,13,.94);backdrop-filter:blur(6px);border-bottom:1px solid rgba(176,141,87,.4)}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(4vw,14px);max-width:1240px}
+nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--brl);font-family:Cinzel,serif;font-weight:700;font-size:17px;white-space:nowrap}
+nav .brand img{width:34px;height:34px;border-radius:4px}
+nav .links{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+nav .links a{color:var(--pa);text-decoration:none;font-size:16px;padding:10px 10px;white-space:nowrap;border-radius:4px}
+nav .links a:hover,nav .links a:focus-visible{color:var(--brl)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 22px;border-radius:4px;font-family:Cinzel,serif;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--br);cursor:pointer;transition:background .2s,color .2s}
+.btn.solid{background:var(--br);color:var(--nt)}.btn.solid:hover{background:var(--brl)}
+.btn.line{color:var(--brl);background:transparent}.btn.line:hover{background:rgba(176,141,87,.15)}
+:focus-visible{outline:3px solid var(--brl);outline-offset:2px}
+/* hero */
+.hero{background:radial-gradient(ellipse at 50% 38%,#2c2a21 0%,var(--nt) 62%);color:var(--pa);text-align:center;padding:clamp(28px,4vw,56px) max(5vw,16px) clamp(48px,6vw,80px)}
+.crest{width:min(420px,78vw);aspect-ratio:1;margin:0 auto;-webkit-mask:radial-gradient(circle at 50% 50%,#000 58%,transparent 71%);mask:radial-gradient(circle at 50% 50%,#000 58%,transparent 71%);animation:rise 1.2s ease-out both}
+.crest img{width:100%;height:100%;display:block}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.hero h1{font-size:clamp(34px,6vw,60px);color:var(--brl);letter-spacing:.04em;margin-top:6px}
+.hero .sub{font-family:Cinzel,serif;font-size:clamp(15px,2vw,19px);color:var(--pa);opacity:.9;margin-top:6px}
+.hero .slogan{font-style:italic;font-size:clamp(20px,2.6vw,26px);color:var(--brl);margin:16px 0 6px}
+.hero .motto{font-size:17px;opacity:.85;margin-bottom:26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.promise{margin-top:28px;font-size:18px;opacity:.9}
+/* rate card */
+.rates{background:var(--pa)}
+.card{max-width:980px;margin:0 auto;background:var(--pa2);border:2px solid var(--br);outline:1px solid var(--br);outline-offset:5px;border-radius:6px;padding:clamp(18px,3.5vw,44px);box-shadow:0 14px 40px rgba(43,43,43,.14)}
+.svc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 18px;padding:16px 0;border-bottom:1px solid rgba(176,141,87,.45)}
+.svc:last-of-type{border-bottom:0}
+.svc h3{font-family:"EB Garamond",serif;font-weight:600;font-size:21px}
+.svc .dur{font-style:italic;color:var(--ol);font-weight:400;font-size:18px;white-space:nowrap}
+.svc .price{font-weight:600;font-size:22px;white-space:nowrap;text-align:right;color:var(--ch)}
+.svc p{grid-column:1/-1;margin:2px 0 0;font-size:17px}
+.inc{margin-top:22px;background:var(--ol);color:var(--pa);border:1px solid var(--br);border-radius:6px;padding:20px clamp(16px,3vw,28px)}
+.inc h3{color:var(--brl);text-align:center;margin-bottom:10px;font-size:17px}
+.inc ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:4px 24px}
+.inc li::before{content:"◆";color:var(--brl);font-size:12px;margin-right:10px;vertical-align:2px}
+.note{text-align:center;margin-top:20px}
+.note strong{font-size:20px;font-style:italic}
+.note small{display:block;font-size:16px;font-style:italic;margin-top:4px}
+/* about */
+.about{background:var(--ch);color:var(--pa)}
+.about h2{color:var(--brl)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:clamp(24px,4vw,56px);align-items:start}
+.exp{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.exp li{border:1px solid rgba(176,141,87,.6);border-radius:999px;padding:4px 14px;font-size:16px}
+.big{font-family:Cinzel,serif;color:var(--brl);font-size:clamp(44px,6vw,64px);line-height:1}
+.values{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:12px;margin-top:10px}
+.values div{border-top:1px solid var(--br);padding-top:10px}
+.values b{font-family:Cinzel,serif;color:var(--brl);font-weight:600;display:block}
+/* how */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:22px;counter-reset:s}
+.step{background:var(--pa2);border:1px solid var(--br);border-radius:6px;padding:22px}
+.step h3{color:var(--ol);margin-bottom:8px}
+.policy{max-width:860px;margin:36px auto 0;border-left:3px solid var(--br);padding:6px 0 6px 20px}
+.policy ul{margin:8px 0 0;padding-left:20px}
+/* faith */
+.faith{background:var(--ol);color:var(--pa)}
+.faith h2{color:var(--pa)}
+.verses{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:22px}
+blockquote{margin:0;background:rgba(18,17,13,.25);border:1px solid rgba(176,141,87,.6);border-radius:6px;padding:22px}
+blockquote p{font-style:italic;font-size:19px}
+blockquote cite{font-family:Cinzel,serif;color:var(--brl);font-style:normal;font-size:15px}
+/* faq */
+details{border-bottom:1px solid rgba(176,141,87,.5);padding:14px 0}
+summary{cursor:pointer;font-weight:600;font-size:20px;min-height:44px;display:flex;align-items:center}
+details p{margin:8px 0 0}
+/* contact */
+.contact{background:radial-gradient(ellipse at 50% 0%,#2c2a21,var(--nt) 70%);color:var(--pa)}
+.contact h2{color:var(--brl)}
+.cbox{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:clamp(24px,4vw,48px);max-width:1000px;margin:0 auto}
+.direct a{display:block;font-size:22px;text-decoration:none;color:var(--pa);padding:6px 0}
+.direct a span{display:block;font-family:Cinzel,serif;font-size:14px;color:var(--brl)}
+form{display:grid;gap:12px}
+label{font-size:16px;display:grid;gap:4px}
+input,select,textarea{font:16px/1.4 "EB Garamond",Georgia,serif;padding:11px 12px;border-radius:4px;border:1px solid var(--br);background:var(--pa2);color:var(--ink);width:100%}
+textarea{min-height:96px;resize:vertical}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
+#out{font-size:16px;color:var(--brl);min-height:1.4em}
+footer{background:var(--nt);color:rgba(232,222,199,.82);font-size:15px;text-align:center;padding:30px max(5vw,16px)}
+footer .cz{color:var(--brl);font-size:14px;letter-spacing:.06em;margin-bottom:10px}
+footer p{max-width:820px;margin:6px auto}
+@media(max-width:700px){nav .brand span{display:none}nav .links a{font-size:15px;padding:10px 7px}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+  <a class="brand" href="#top"><img src="favicon.png" alt=""><span>Krause Training</span></a>
+  <div class="links"><a href="#rates">Lessons</a><a href="#about">About</a><a href="#booking">Booking</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="crest"><img src="logo.jpg" width="640" height="640" alt="Krause Training and Consulting shield logo"></div>
+  <h1>Krause</h1>
+  <div class="sub">Training and Consulting</div>
+  <p class="slogan">Rooted in Faith. Grounded in Experience.</p>
+  <p class="motto">Safety • Confidence • Responsibility</p>
+  <div class="cta">
+    <a class="btn solid" href="#contact">Request a lesson</a>
+    <a class="btn line" href="#rates">See lessons &amp; rates</a>
+  </div>
+  <p class="promise">Private, patient firearms education in Summerville, South Carolina. Beginners welcome.</p>
+</header>
+
+<section class="band rates" id="rates">
+  <div class="wrap">
+    <h2>Lessons &amp; Rates</h2>
+    <div class="rule">★</div>
+    <p class="lede">Every lesson is one-on-one or small-group, paced to you, and focused on safe, responsible ownership.</p>
+    <div class="card" id="svcs"></div>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="wrap grid2">
+    <div>
+      <h2 style="text-align:left">About Your Instructor</h2>
+      <div class="rule" style="margin-left:0">★</div>
+      <p>I'm Thomas Krause. I started Krause Training and Consulting to give people a calm, respectful place to learn: whether you've never held a firearm, just bought your first one, or want your family to understand safe handling at home.</p>
+      <p>I bring a career built around safety and service, and I teach the way I'd want my own family taught: clear, patient, and without judgment.</p>
+      <p>KTC is a Christian-owned business. I believe in doing every job "heartily, as to the Lord," and that starts with treating every student with honesty and care.</p>
+    </div>
+    <div>
+      <div class="big">16+</div>
+      <p class="cz" style="color:var(--pa);font-size:17px;margin:6px 0 14px">Years of combined experience in</p>
+      <ul class="exp">
+        <li>Law enforcement</li><li>Firefighting</li><li>Emergency services</li><li>Security</li><li>Security training</li><li>Critical infrastructure protection</li><li>Anti-terrorism</li><li>Firearms instruction</li><li>Range safety</li>
+      </ul>
+      <div class="values">
+        <div><b>Faith</b>Rooted in it</div><div><b>Service</b>You come first</div><div><b>Safety</b>Always, every time</div><div><b>Integrity</b>Honest, plain answers</div><div><b>Responsibility</b>For every round, every lesson</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="booking">
+  <div class="wrap">
+    <h2>How Booking Works</h2>
+    <div class="rule">★</div>
+    <div class="steps">
+      <div class="step"><h3>1. Reach out</h3><p>Call, text or email, or send the request form below. Tell me your experience level and what you'd like to learn.</p></div>
+      <div class="step"><h3>2. Pick a time</h3><p>We'll find a time that works. A 50% deposit holds your appointment; the balance is due at your lesson.</p></div>
+      <div class="step"><h3>3. Learn</h3><p>Lessons are held at a local indoor range in Summerville. Range time, classroom, rental firearms, eye and ear protection and targets are included. Ammunition not included.</p></div>
+    </div>
+    <div class="policy">
+      <h3 style="color:var(--ol)">Deposits &amp; cancellations</h3>
+      <ul>
+        <li>A 50% deposit is required to book.</li>
+        <li>Please give at least 24 hours' notice to cancel or reschedule an individual lesson, and 48 hours for couples, family and small-group lessons.</li>
+        <li>Late cancellations forfeit 50% of the deposit. No-shows forfeit the full deposit.</li>
+        <li>All students sign the host range's waiver before range time and follow its rules.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band faith" id="faith">
+  <div class="wrap">
+    <h2>Rooted in Faith</h2>
+    <div class="rule" style="color:var(--brl)">✝</div>
+    <div class="verses">
+      <blockquote><p>"And whatsoever ye do, do it heartily, as to the Lord, and not unto men."</p><cite>Colossians 3:23 (KJV)</cite></blockquote>
+      <blockquote><p>"Iron sharpeneth iron; so a man sharpeneth the countenance of his friend."</p><cite>Proverbs 27:17 (KJV)</cite></blockquote>
+      <blockquote><p>"He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?"</p><cite>Micah 6:8 (KJV)</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap" style="max-width:820px">
+    <h2>Common Questions</h2>
+    <div class="rule">★</div>
+    <details><summary>I've never fired a gun. Is this for me?</summary><p>Yes. Most of my students are beginners. The Basic and Comprehensive Introductions start from the very beginning, with classroom time before any range time.</p></details>
+    <details><summary>Do I need my own firearm or gear?</summary><p>No. Rental firearms, eye and ear protection, targets and training materials are included. You're welcome to bring your own firearm if you'd like to learn on it.</p></details>
+    <details><summary>What isn't included?</summary><p>Ammunition not included. KTC does not sell firearms or ammunition.</p></details>
+    <details><summary>Can my kids come?</summary><p>Yes, with the Family lesson. Students must be at least 6 years old, with a parent, grandparent or legal guardian present.</p></details>
+    <details><summary>Where are lessons held?</summary><p>At an indoor range in Summerville, SC. I'll confirm the location and details when you book.</p></details>
+    <details><summary>Do you offer consulting?</summary><p>Yes. Reach out to talk about safety, security or training consulting for your organization.</p></details>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Request a Lesson</h2>
+    <div class="rule">★</div>
+    <div class="cbox">
+      <div class="direct">
+        <p>The fastest way to book is to call or text. I'll get back to you as soon as I can.</p>
+        <a href="tel:+17326859918"><span>Call or text</span>732-685-9918</a>
+        <a href="mailto:krause@instructor.net"><span>Email</span>krause@instructor.net</a>
+        <p style="margin-top:14px"><span class="cz" style="color:var(--brl);font-size:14px;display:block">Serving</span>Summerville, South Carolina</p>
+      </div>
+      <form id="req" novalidate>
+        <div class="row2">
+          <label>Name<input id="f-name" name="name" autocomplete="name" required></label>
+          <label>Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
+        </div>
+        <label>Lesson<select id="f-svc" name="svc"></select></label>
+        <div class="row2">
+          <label>Experience<select id="f-exp" name="exp"><option>Brand new</option><option>Some experience</option><option>Experienced</option></select></label>
+          <label>Preferred days/times<input id="f-when" name="when" placeholder="e.g. Saturday mornings"></label>
+        </div>
+        <label>Anything else?<textarea id="f-msg" name="msg"></textarea></label>
+        <button class="btn solid" type="submit">Email my request</button>
+        <p id="out" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="cz">Training | Education | Consulting | Readiness</div>
+  <p>© <span id="yr">2026</span> Krause Training and Consulting · Summerville, SC · Christian-owned</p>
+  <p>Krause Training and Consulting is an independent business. It is not affiliated with, endorsed by, or representing any range, retailer, manufacturer or government agency. Lessons are held at a host facility under its rules and waivers. Ammunition not included.</p>
+</footer>
+
+<script>
+{
+const S=[
+ ["Individual appointment","1 hour","$65","A personalized appointment built around your experience level, safety knowledge and questions."],
+ ["Basic Handgun/Rifle Introduction","2 hours","$120","A structured introduction to responsible ownership, firearm safety, equipment familiarity, range etiquette, supervised range time and foundational knowledge. Ideal for beginners."],
+ ["Comprehensive Handgun/Rifle Introduction","3 hours","$165","The flagship course: expanded classroom education, more individual attention, responsible ownership, secure storage, manufacturer-recommended care, supervised range time and an educational assessment."],
+ ["Couples appointment","2 hours","$175","A shared lesson for two adults, with individual attention and household safety considerations."],
+ ["Family lesson","2 hours","$185","Responsibility, accident prevention, household safety, secure storage and age-appropriate education. Minimum age 6, with a parent, grandparent or legal guardian present."],
+ ["Small group (3–4 students)","2 hours","$75/person","Shared classroom education with personal attention for three to four adult students."],
+ ["Continuing education package","Four 1-hour sessions","$240","Four appointments built around your ongoing goals and progress. A $20 savings over four individual appointments."]
+];
+const inc=["Personalized instruction","Classroom and range access","Complimentary rental firearms","Eye and ear protection","Standard targets","Training materials and equipment"];
+document.getElementById('svcs').innerHTML=S.map(s=>`<div class="svc"><h3>${s[0]} <span class="dur">· ${s[1]}</span></h3><div class="price">${s[2]}</div><p>${s[3]}</p></div>`).join('')+
+ `<div class="inc"><h3>Every lesson includes</h3><ul>${inc.map(i=>`<li>${i}</li>`).join('')}</ul></div>`+
+ `<div class="note"><strong>Everything included except ammunition.</strong><small>Ammunition not included. No hidden fees. No equipment required. Beginners welcome.</small></div>`;
+const sel=document.getElementById('f-svc');
+sel.innerHTML=S.map(s=>`<option>${s[0]} (${s[2]})</option>`).join('')+'<option>Consulting inquiry</option><option>Not sure yet</option>';
+document.getElementById('yr').textContent=new Date().getFullYear();
+const v=id=>document.getElementById(id).value.trim();
+document.getElementById('req').addEventListener('submit',e=>{
+  e.preventDefault();
+  const out=document.getElementById('out');
+  if(!v('f-name')){out.textContent='Please add your name.';document.getElementById('f-name').focus();return}
+  const body=`Name: ${v('f-name')}\nPhone: ${v('f-phone')}\nLesson: ${v('f-svc')}\nExperience: ${v('f-exp')}\nPreferred times: ${v('f-when')}\n\n${v('f-msg')}`;
+  location.href='mailto:krause@instructor.net?subject='+encodeURIComponent('Lesson request: '+v('f-name'))+'&body='+encodeURIComponent(body);
+  out.textContent='Your email app should open with your request filled in. If it doesn’t, email krause@instructor.net or call 732-685-9918.';
+});
+}
+</script>
+</body>
+</html>
