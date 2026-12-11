@@ -301,12 +301,17 @@ document.getElementById('req').addEventListener('submit',async e=>{
   const body=`Name: ${v('f-name')}\nPhone: ${v('f-phone')}\nEmail: ${v('f-email')}\nLesson: ${v('f-svc')}\nExperience: ${v('f-exp')}\nPreferred times: ${v('f-when')}\n\n${v('f-msg')}`;
   const mailto=()=>{location.href='mailto:info@krausetraining.net?subject='+encodeURIComponent('Lesson request: '+v('f-name'))+'&body='+encodeURIComponent(body);
     out.textContent='Your email app should open with your request filled in. If it doesn’t, email info@krausetraining.net or call 732-685-9918.'};
+  // Form service endpoint (Formspree), e.g. https://formspree.io/f/abcdwxyz. Empty = open the visitor's email app.
+  const FORM_ENDPOINT='';
+  if(!FORM_ENDPOINT){mailto();return}
   btn.disabled=true; out.textContent='Sending…';
   try{
-    const r=await fetch('https://formsubmit.co/ajax/info@krausetraining.net',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify({_subject:'Lesson request: '+v('f-name'),_template:'table',Name:v('f-name'),Phone:v('f-phone'),email:v('f-email'),Lesson:v('f-svc'),Experience:v('f-exp'),'Preferred times':v('f-when'),Message:v('f-msg')})});
+    const ctl=new AbortController(), t=setTimeout(()=>ctl.abort(),10000);
+    const r=await fetch(FORM_ENDPOINT,{method:'POST',signal:ctl.signal,headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify({_subject:'Lesson request: '+v('f-name'),Name:v('f-name'),Phone:v('f-phone'),email:v('f-email'),Lesson:v('f-svc'),Experience:v('f-exp'),'Preferred times':v('f-when'),Message:v('f-msg')})});
+    clearTimeout(t);
     const d=await r.json().catch(()=>({}));
-    if(r.ok&&String(d.success)==='true'){document.getElementById('req').reset();out.textContent='Thank you! Your request was sent. I’ll get back to you as soon as I can. For anything urgent, call or text 732-685-9918.'}
+    if(r.ok&&d.ok!==false){document.getElementById('req').reset();out.textContent='Thank you! Your request was sent. I’ll get back to you as soon as I can. For anything urgent, call or text 732-685-9918.'}
     else mailto();
   }catch(_){mailto()}
   btn.disabled=false;
