@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Krause Training and Consulting","url":"https://krausetraining.net","telephone":"+1-732-685-9918","email":"krause@instructor.net","areaServed":"Summerville, South Carolina","address":{"@type":"PostalAddress","addressLocality":"Summerville","addressRegion":"SC","addressCountry":"US"},"slogan":"Rooted in Faith. Grounded in Experience."}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Krause Training and Consulting","url":"https://krausetraining.net","telephone":"+1-732-685-9918","email":"info@krausetraining.net","areaServed":"Summerville, South Carolina","address":{"@type":"PostalAddress","addressLocality":"Summerville","addressRegion":"SC","addressCountry":"US"},"slogan":"Rooted in Faith. Grounded in Experience."}
 </script>
 <style>
 /* VOICE: steady, courteous, faith-grounded; a trusted instructor, never tactical.
@@ -78,6 +78,10 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--brl)}
 .note strong{font-size:20px;font-style:italic}
 .note small{display:block;font-size:16px;font-style:italic;margin-top:4px}
 /* about */
+.mission .wrap{max-width:760px;text-align:center}
+.mission p{font-size:19px;margin:0 0 16px}
+.mission .slogan{font-style:italic;color:var(--ol);font-size:clamp(19px,2.4vw,23px);margin-top:22px}
+.about h3{color:var(--brl);margin:0 0 12px}
 .about{background:var(--ch);color:var(--pa)}
 .about h2{color:var(--brl)}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:clamp(24px,4vw,56px);align-items:start}
@@ -125,7 +129,7 @@ footer p{max-width:820px;margin:6px auto}
 <body>
 <nav aria-label="Main"><div class="wrap">
   <a class="brand" href="#top"><img src="favicon.png" alt=""><span>Krause Training</span></a>
-  <div class="links"><a href="#rates">Lessons</a><a href="#about">About</a><a href="#booking">Booking</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+  <div class="links"><a href="#mission">Mission</a><a href="#rates">Lessons</a><a href="#about">About</a><a href="#booking">Booking</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
 </div></nav>
 
 <header class="hero" id="top">
@@ -141,6 +145,18 @@ footer p{max-width:820px;margin:6px auto}
   <p class="promise">Private, patient firearms education in Summerville, South Carolina. Beginners welcome.</p>
 </header>
 
+<section class="band mission" id="mission">
+  <div class="wrap">
+    <h2>Our Mission</h2>
+    <div class="rule">★</div>
+    <p>Krause Training and Consulting is founded on Christian principles, professional experience and a commitment to safety, education and responsible citizenship.</p>
+    <p>Drawing upon experience in law enforcement, firefighting, emergency services, professional security, firearms instruction and range safety, our mission is to provide personalized education and professional services in a safe, respectful and professional environment.</p>
+    <p>We believe education should be grounded in integrity, discipline, humility, personal responsibility and respect for human life.</p>
+    <p>We are committed to serving individuals, families and communities with patience, professionalism and honesty.</p>
+    <p class="slogan">Rooted in Faith. Grounded in Experience.</p>
+  </div>
+</section>
+
 <section class="band rates" id="rates">
   <div class="wrap">
     <h2>Lessons &amp; Rates</h2>
@@ -155,9 +171,11 @@ footer p{max-width:820px;margin:6px auto}
     <div>
       <h2 style="text-align:left">About Your Instructor</h2>
       <div class="rule" style="margin-left:0">★</div>
-      <p>I'm Thomas Krause. I started Krause Training and Consulting to give people a calm, respectful place to learn: whether you've never held a firearm, just bought your first one, or want your family to understand safe handling at home.</p>
-      <p>I bring a career built around safety and service, and I teach the way I'd want my own family taught: clear, patient, and without judgment.</p>
-      <p>KTC is a Christian-owned business. I believe in doing every job "heartily, as to the Lord," and that starts with treating every student with honesty and care.</p>
+      <h3>Thomas Krause — Owner &amp; Instructor</h3>
+      <p>Thomas brings more than 16 years of combined experience in law enforcement, emergency services, security and public safety to Krause Training and Consulting.</p>
+      <p>His professional background includes law enforcement, firefighting, emergency response, critical infrastructure protection, anti-terrorism, security training and firearms instruction. He currently works as a Range Safety Officer and has previously held South Carolina Law Enforcement Division (SLED) Security Firearms Training Officer certification.</p>
+      <p>As a Christian, husband and father, Thomas believes that education and responsible firearm ownership begin with discipline, integrity, humility and respect for human life.</p>
+      <p>His approach emphasizes personalized instruction, patience, professional standards and an unwavering commitment to safety.</p>
     </div>
     <div>
       <div class="big">16+</div>
@@ -226,7 +244,7 @@ footer p{max-width:820px;margin:6px auto}
       <div class="direct">
         <p>The fastest way to book is to call or text. I'll get back to you as soon as I can.</p>
         <a href="tel:+17326859918"><span>Call or text</span>732-685-9918</a>
-        <a href="mailto:krause@instructor.net"><span>Email</span>krause@instructor.net</a>
+        <a href="mailto:info@krausetraining.net"><span>Email</span>info@krausetraining.net</a>
         <p style="margin-top:14px"><span class="cz" style="color:var(--brl);font-size:14px;display:block">Serving</span>Summerville, South Carolina</p>
       </div>
       <form id="req" novalidate>
@@ -277,8 +295,8 @@ document.getElementById('req').addEventListener('submit',e=>{
   const out=document.getElementById('out');
   if(!v('f-name')){out.textContent='Please add your name.';document.getElementById('f-name').focus();return}
   const body=`Name: ${v('f-name')}\nPhone: ${v('f-phone')}\nLesson: ${v('f-svc')}\nExperience: ${v('f-exp')}\nPreferred times: ${v('f-when')}\n\n${v('f-msg')}`;
-  location.href='mailto:krause@instructor.net?subject='+encodeURIComponent('Lesson request: '+v('f-name'))+'&body='+encodeURIComponent(body);
-  out.textContent='Your email app should open with your request filled in. If it doesn’t, email krause@instructor.net or call 732-685-9918.';
+  location.href='mailto:info@krausetraining.net?subject='+encodeURIComponent('Lesson request: '+v('f-name'))+'&body='+encodeURIComponent(body);
+  out.textContent='Your email app should open with your request filled in. If it doesn’t, email info@krausetraining.net or call 732-685-9918.';
 });
 }
 </script>
