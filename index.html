@@ -252,13 +252,15 @@ footer p{max-width:820px;margin:6px auto}
           <label>Name<input id="f-name" name="name" autocomplete="name" required></label>
           <label>Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
         </div>
+        <label>Email<input id="f-email" name="email" type="email" autocomplete="email"></label>
         <label>Lesson<select id="f-svc" name="svc"></select></label>
         <div class="row2">
           <label>Experience<select id="f-exp" name="exp"><option>Brand new</option><option>Some experience</option><option>Experienced</option></select></label>
           <label>Preferred days/times<input id="f-when" name="when" placeholder="e.g. Saturday mornings"></label>
         </div>
         <label>Anything else?<textarea id="f-msg" name="msg"></textarea></label>
-        <button class="btn solid" type="submit">Email my request</button>
+        <input type="text" name="_honey" id="f-honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <button class="btn solid" type="submit" id="f-send">Send my request</button>
         <p id="out" role="status"></p>
       </form>
     </div>
@@ -290,13 +292,24 @@ const sel=document.getElementById('f-svc');
 sel.innerHTML=S.map(s=>`<option>${s[0]} (${s[2]})</option>`).join('')+'<option>Consulting inquiry</option><option>Not sure yet</option>';
 document.getElementById('yr').textContent=new Date().getFullYear();
 const v=id=>document.getElementById(id).value.trim();
-document.getElementById('req').addEventListener('submit',e=>{
+document.getElementById('req').addEventListener('submit',async e=>{
   e.preventDefault();
-  const out=document.getElementById('out');
+  const out=document.getElementById('out'), btn=document.getElementById('f-send');
   if(!v('f-name')){out.textContent='Please add your name.';document.getElementById('f-name').focus();return}
-  const body=`Name: ${v('f-name')}\nPhone: ${v('f-phone')}\nLesson: ${v('f-svc')}\nExperience: ${v('f-exp')}\nPreferred times: ${v('f-when')}\n\n${v('f-msg')}`;
-  location.href='mailto:info@krausetraining.net?subject='+encodeURIComponent('Lesson request: '+v('f-name'))+'&body='+encodeURIComponent(body);
-  out.textContent='Your email app should open with your request filled in. If it doesn’t, email info@krausetraining.net or call 732-685-9918.';
+  if(!v('f-phone')&&!v('f-email')){out.textContent='Please add a phone number or email so I can reach you.';document.getElementById('f-phone').focus();return}
+  if(v('f-honey'))return;
+  const body=`Name: ${v('f-name')}\nPhone: ${v('f-phone')}\nEmail: ${v('f-email')}\nLesson: ${v('f-svc')}\nExperience: ${v('f-exp')}\nPreferred times: ${v('f-when')}\n\n${v('f-msg')}`;
+  const mailto=()=>{location.href='mailto:info@krausetraining.net?subject='+encodeURIComponent('Lesson request: '+v('f-name'))+'&body='+encodeURIComponent(body);
+    out.textContent='Your email app should open with your request filled in. If it doesn’t, email info@krausetraining.net or call 732-685-9918.'};
+  btn.disabled=true; out.textContent='Sending…';
+  try{
+    const r=await fetch('https://formsubmit.co/ajax/info@krausetraining.net',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify({_subject:'Lesson request: '+v('f-name'),_template:'table',Name:v('f-name'),Phone:v('f-phone'),email:v('f-email'),Lesson:v('f-svc'),Experience:v('f-exp'),'Preferred times':v('f-when'),Message:v('f-msg')})});
+    const d=await r.json().catch(()=>({}));
+    if(r.ok&&String(d.success)==='true'){document.getElementById('req').reset();out.textContent='Thank you! Your request was sent. I’ll get back to you as soon as I can. For anything urgent, call or text 732-685-9918.'}
+    else mailto();
+  }catch(_){mailto()}
+  btn.disabled=false;
 });
 }
 </script>
