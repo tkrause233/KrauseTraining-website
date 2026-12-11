@@ -302,7 +302,7 @@ document.getElementById('req').addEventListener('submit',async e=>{
   const mailto=()=>{location.href='mailto:info@krausetraining.net?subject='+encodeURIComponent('Lesson request: '+v('f-name'))+'&body='+encodeURIComponent(body);
     out.textContent='Your email app should open with your request filled in. If it doesn’t, email info@krausetraining.net or call 732-685-9918.'};
   // Form service endpoint (Formspree), e.g. https://formspree.io/f/abcdwxyz. Empty = open the visitor's email app.
-  const FORM_ENDPOINT='';
+  const FORM_ENDPOINT='https://formspree.io/f/xzegekgw';
   if(!FORM_ENDPOINT){mailto();return}
   btn.disabled=true; out.textContent='Sending…';
   try{
