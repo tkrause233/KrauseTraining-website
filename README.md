@@ -33,3 +33,4 @@ GitHub Pages is free only for **public** repositories on a free GitHub account
 ## Editing
 Edit `index.html` on github.com (pencil icon) and commit. The site updates in about a minute.
 Prices live in the `const S=[...]` list near the bottom of `index.html`.
+
