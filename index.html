@@ -38,6 +38,11 @@ a{color:inherit}
 .rule{display:flex;align-items:center;gap:14px;justify-content:center;color:var(--br);margin:14px auto 26px;max-width:420px}
 .rule::before,.rule::after{content:"";flex:1;height:1px;background:currentColor;opacity:.8}
 .lede{text-align:center;max-width:640px;margin:0 auto 34px;font-size:19px}
+/* announcement */
+.announce{background:var(--br);color:var(--nt);text-align:center;font-family:Cinzel,serif;font-weight:700;font-size:16px;letter-spacing:.04em;padding:10px 14px;line-height:1.4}
+.announce a{color:var(--nt);text-decoration:underline;text-underline-offset:3px;font-family:inherit;margin-left:8px;white-space:nowrap}
+.announce a:hover,.announce a:focus-visible{color:#000}
+@media(max-width:700px){.announce{font-size:14px}}
 /* nav */
 nav{position:sticky;top:0;z-index:5;background:rgba(18,17,13,.94);backdrop-filter:blur(6px);border-bottom:1px solid rgba(176,141,87,.4)}
 nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(4vw,14px);max-width:1240px}
@@ -127,6 +132,7 @@ footer p{max-width:820px;margin:6px auto}
 </style>
 </head>
 <body>
+<div class="announce" role="note">Now booking: classes begin January 2027. <a href="#contact">Request a lesson</a></div>
 <nav aria-label="Main"><div class="wrap">
   <a class="brand" href="#top"><img src="favicon.png" alt=""><span>Krause Training</span></a>
   <div class="links"><a href="#mission">Mission</a><a href="#rates">Lessons</a><a href="#about">About</a><a href="#booking">Booking</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
