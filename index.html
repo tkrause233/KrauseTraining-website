@@ -74,6 +74,9 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--brl)}
 .svc h3{font-family:"EB Garamond",serif;font-weight:600;font-size:21px}
 .svc .dur{font-style:italic;color:var(--ol);font-weight:400;font-size:18px;white-space:nowrap}
 .svc .price{font-weight:600;font-size:22px;white-space:nowrap;text-align:right;color:var(--ch)}
+.svc .svlink{color:var(--ch);text-decoration:underline;text-decoration-color:var(--br);text-decoration-thickness:1px;text-underline-offset:4px}
+.svc .svlink:hover,.svc .svlink:focus-visible{color:var(--ol);text-decoration-thickness:2px}
+.svc .svlink::after{content:" ›";color:var(--br);text-decoration:none;display:inline-block;margin-left:2px}
 .svc p{grid-column:1/-1;margin:2px 0 0;font-size:17px}
 .inc{margin-top:22px;background:var(--ol);color:var(--pa);border:1px solid var(--br);border-radius:6px;padding:20px clamp(16px,3vw,28px)}
 .inc h3{color:var(--brl);text-align:center;margin-bottom:10px;font-size:17px}
@@ -284,16 +287,16 @@ footer p{max-width:820px;margin:6px auto}
 <script>
 {
 const S=[
- ["Individual appointment","1 hour","$65","A personalized appointment built around your experience level, safety knowledge and questions."],
- ["Basic Handgun/Rifle Introduction","2 hours","$120","A structured introduction to responsible ownership, firearm safety, equipment familiarity, range etiquette, supervised range time and foundational knowledge. Ideal for beginners."],
- ["Comprehensive Handgun/Rifle Introduction","3 hours","$165","The flagship course: expanded classroom education, more individual attention, responsible ownership, secure storage, manufacturer-recommended care, supervised range time and an educational assessment."],
- ["Couples appointment","2 hours","$175","A shared lesson for two adults, with individual attention and household safety considerations."],
- ["Family lesson","2 hours","$185","Responsibility, accident prevention, household safety, secure storage and age-appropriate education. Minimum age 6, with a parent, grandparent or legal guardian present."],
- ["Small group (3–4 students)","2 hours","$75/person","Shared classroom education with personal attention for three to four adult students."],
- ["Continuing education package","Four 1-hour sessions","$240","Four appointments built around your ongoing goals and progress. A $20 savings over four individual appointments."]
+ ["Individual appointment","1 hour","$65","A personalized appointment built around your experience level, safety knowledge and questions.","individual"],
+ ["Basic Handgun/Rifle Introduction","2 hours","$120","A structured introduction to responsible ownership, firearm safety, equipment familiarity, range etiquette, supervised range time and foundational knowledge. Ideal for beginners.","basic"],
+ ["Comprehensive Handgun/Rifle Introduction","3 hours","$165","The flagship course: expanded classroom education, more individual attention, responsible ownership, secure storage, manufacturer-recommended care, supervised range time and an educational assessment.","comprehensive"],
+ ["Couples appointment","2 hours","$175","A shared lesson for two adults, with individual attention and household safety considerations.","couples"],
+ ["Family lesson","2 hours","$185","Responsibility, accident prevention, household safety, secure storage and age-appropriate education. Minimum age 6, with a parent, grandparent or legal guardian present.","family"],
+ ["Small group (3–4 students)","2 hours","$75/person","Shared classroom education with personal attention for three to four adult students.","group"],
+ ["Continuing education package","Four 1-hour sessions","$240","Four appointments built around your ongoing goals and progress. A $20 savings over four individual appointments.","package"]
 ];
 const inc=["Personalized instruction","Classroom and range access","Complimentary rental firearms","Eye and ear protection","Standard targets","Training materials and equipment"];
-document.getElementById('svcs').innerHTML=S.map(s=>`<div class="svc"><h3>${s[0]} <span class="dur">· ${s[1]}</span></h3><div class="price">${s[2]}</div><p>${s[3]}</p></div>`).join('')+
+document.getElementById('svcs').innerHTML=S.map(s=>`<div class="svc"><h3><a class="svlink" href="classes.html#${s[4]}">${s[0]}</a> <span class="dur">· ${s[1]}</span></h3><div class="price">${s[2]}</div><p>${s[3]}</p></div>`).join('')+
  `<div class="inc"><h3>Every lesson includes</h3><ul>${inc.map(i=>`<li>${i}</li>`).join('')}</ul></div>`+
  `<div class="note"><strong>Everything included except ammunition.</strong><small>Ammunition not included. No hidden fees. No equipment required. Beginners welcome.</small></div>`;
 const sel=document.getElementById('f-svc');

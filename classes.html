@@ -356,6 +356,11 @@ footer a{color:var(--brl)}
   <p>© <span id="yr">2026</span> Krause Training and Consulting · Summerville, SC · Christian-owned · <a href="tel:+18439007739">(843) 900-7739</a> · <a href="mailto:info@krausetraining.net">info@krausetraining.net</a></p>
   <p>Krause Training and Consulting is an independent business. It is not affiliated with, endorsed by, or representing any range, retailer, manufacturer or government agency. Lessons are held at a host facility under its rules and waivers. KTC classes are not a South Carolina concealed weapons permit (CWP) course. Ammunition not included.</p>
 </footer>
-<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+// Re-scroll to the linked class once fonts have loaded, so the page lands on the right class.
+if(location.hash){const go=()=>{const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()};
+ (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(()=>requestAnimationFrame(go));window.addEventListener('load',go)}
+</script>
 </body>
 </html>
