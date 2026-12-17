@@ -3,7 +3,9 @@
 Website for Krause Training and Consulting. A plain static site (no build step), hosted free on GitHub Pages.
 
 ## Files
-- `index.html` – the whole site (text, prices, styles, request form)
+- `index.html` – home page (text, prices, styles, request form)
+- `classes.html` – what each class includes
+- `deposit.html` – deposit payment links
 - `logo.jpg`, `favicon.png`, `apple-touch-icon.png` – shield logo
 - `CNAME` – tells GitHub Pages to serve the site at krausetraining.net
 - `.nojekyll` – serve files as-is
@@ -32,5 +34,7 @@ GitHub Pages is free only for **public** repositories on a free GitHub account
 
 ## Editing
 Edit `index.html` on github.com (pencil icon) and commit. The site updates in about a minute.
-Prices live in the `const S=[...]` list near the bottom of `index.html`.
+Prices are written directly in the Lessons & Rates section (`id="svcs"`) and in the Lesson dropdown of the request form in `index.html`. Change both, plus `classes.html` and `deposit.html`, when a price changes.
+
+`robots.txt` and `sitemap.xml` help Google find the pages. Add new pages to `sitemap.xml`.
 

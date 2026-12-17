@@ -3,19 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pay Your Deposit · Krause Training and Consulting</title>
+<title>Pay Your Lesson Deposit · Krause Training and Consulting</title>
 <meta name="claude:search" content="The deposit page of a small Summerville, SC firearms instruction business website: a list of its seven lessons with the 50% deposit for each and a button to pay it by card, plus a note that Venmo and other ways to pay are available on request. Same olive, brass and parchment look as the home page.">
 <meta name="description" content="Pay the 50% deposit to hold your Krause Training and Consulting lesson in Summerville, SC.">
-<meta property="og:title" content="Pay Your Deposit · Krause Training and Consulting">
+<meta property="og:title" content="Pay Your Lesson Deposit · Krause Training and Consulting">
 <meta property="og:description" content="Rooted in Faith. Grounded in Experience. Private firearms education in Summerville, SC.">
-<meta property="og:image" content="logo.jpg">
+<meta property="og:image" content="https://krausetraining.net/logo.jpg">
+<meta property="og:image:width" content="640">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Krause Training and Consulting shield logo">
+<meta property="og:url" content="https://krausetraining.net/deposit.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Krause Training and Consulting">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://krausetraining.net/deposit.html">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Krause Training and Consulting","url":"https://krausetraining.net","telephone":"+1-843-900-7739","email":"info@krausetraining.net","areaServed":"Summerville, South Carolina","address":{"@type":"PostalAddress","addressLocality":"Summerville","addressRegion":"SC","addressCountry":"US"},"slogan":"Rooted in Faith. Grounded in Experience."}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Krause Training and Consulting","url":"https://krausetraining.net/","image":"https://krausetraining.net/logo.jpg","logo":"https://krausetraining.net/logo.jpg","description":"Private, beginner-friendly firearms education in Summerville, SC, at a local indoor range or at a student's own range or land where legal and safe.","telephone":"+1-843-900-7739","email":"info@krausetraining.net","priceRange":"$65-$240","areaServed":[{"@type":"City","name":"Summerville, South Carolina"},{"@type":"AdministrativeArea","name":"Dorchester County, South Carolina"}],"address":{"@type":"PostalAddress","addressLocality":"Summerville","addressRegion":"SC","addressCountry":"US"},"slogan":"Rooted in Faith. Grounded in Experience."}
 </script>
 <style>
 /* VOICE: steady, courteous, faith-grounded; a trusted instructor, never tactical.
@@ -145,13 +153,30 @@ nav .links a[aria-current]{color:var(--brl)}
 .paynote{max-width:860px;margin:20px auto 0;text-align:center;font-size:17px}
 .phero{padding-top:clamp(40px,6vw,72px)}
 .phero .sub{font-family:Cinzel,serif;color:var(--brl);letter-spacing:.06em;margin:0 0 6px}
+
+/* phone menu + call bar */
+nav .menu{display:none;margin-left:auto;background:transparent;border:1px solid var(--br);color:var(--brl);font:600 15px Cinzel,serif;padding:8px 14px;border-radius:4px;cursor:pointer;min-height:44px}
+.callbar{display:none}
+@media(max-width:700px){
+ nav .wrap{position:relative;flex-wrap:wrap}
+ nav .menu{display:inline-flex;align-items:center;gap:8px}
+ nav .links{display:none;flex-direction:column;gap:0;width:100%;margin:0;padding:6px 0 4px;overflow:visible}
+ nav.open .links{display:flex}
+ nav .links a{font-size:17px;padding:12px 6px;border-top:1px solid rgba(176,141,87,.25)}
+ .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:6;background:rgba(18,17,13,.97);border-top:1px solid var(--br);padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:8px}
+ .callbar a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:4px;font:600 15px Cinzel,serif;text-decoration:none;border:1px solid var(--br)}
+ .callbar a.call{background:var(--br);color:var(--nt)}
+ .callbar a.text{color:var(--brl)}
+ body{padding-bottom:72px}
+}
 </style>
 </head>
 <body>
-<div class="announce" role="note">Now booking: classes begin January 2027. <a href="/#contact">Request a lesson</a></div>
+<div class="announce" role="note"><span class="ann-t">Now booking: classes begin January 2027.</span> <a href="/#contact">Request a lesson</a></div>
 <nav aria-label="Main"><div class="wrap">
   <a class="brand" href="/"><img src="favicon.png" alt=""><span>Krause Training</span></a>
-  <div class="links"><a href="/#mission">Mission</a><a href="/#rates">Lessons</a><a href="classes.html">Classes</a><a href="/#about">About</a><a href="/#booking">Booking</a><a href="deposit.html" aria-current="page">Deposit</a><a href="/#faq">FAQ</a><a href="/#contact">Contact</a></div>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks">Menu <span aria-hidden="true">☰</span></button>
+  <div class="links" id="navlinks"><a href="/#mission">Mission</a><a href="/#rates">Lessons</a><a href="classes.html">Classes</a><a href="/#about">About</a><a href="/#booking">Booking</a><a href="deposit.html" aria-current="page">Deposit</a><a href="/#faq">FAQ</a><a href="/#contact">Contact</a></div>
 </div></nav>
 
 <header class="hero phero" id="top">
@@ -163,16 +188,15 @@ nav .links a[aria-current]{color:var(--brl)}
 <section class="band">
   <div class="wrap">
     <div class="pay">
-      <h3>Pay your deposit</h3>
       <p>Once we've agreed on a lesson time, pay your 50% deposit here to hold it. The balance is due at your lesson.</p>
       <ul>
-        <li><span>Individual Lesson, 1 hr</span><b>$32.50</b><a class="btn solid" href="https://buy.stripe.com/14AbIUf9F6tF8D20tafIs00" target="_blank" rel="noopener">Pay deposit</a></li>
-        <li><span>Basic Intro, 2 hr</span><b>$60.00</b><a class="btn solid" href="https://buy.stripe.com/bJe28k3qXdW79H68ZGfIs07" target="_blank" rel="noopener">Pay deposit</a></li>
-        <li><span>Comprehensive Intro, 3 hr</span><b>$82.50</b><a class="btn solid" href="https://buy.stripe.com/7sYcMY4v19FR9H65NufIs08" target="_blank" rel="noopener">Pay deposit</a></li>
-        <li><span>Couples Lesson, 2 hr</span><b>$87.50</b><a class="btn solid" href="https://buy.stripe.com/fZu4gs5z5f0bg5u2BifIs03" target="_blank" rel="noopener">Pay deposit</a></li>
+        <li><span>Individual Appointment, 1 hr</span><b>$32.50</b><a class="btn solid" href="https://buy.stripe.com/14AbIUf9F6tF8D20tafIs00" target="_blank" rel="noopener">Pay deposit</a></li>
+        <li><span>Basic Introduction, 2 hr</span><b>$60.00</b><a class="btn solid" href="https://buy.stripe.com/bJe28k3qXdW79H68ZGfIs07" target="_blank" rel="noopener">Pay deposit</a></li>
+        <li><span>Comprehensive Introduction, 3 hr</span><b>$82.50</b><a class="btn solid" href="https://buy.stripe.com/7sYcMY4v19FR9H65NufIs08" target="_blank" rel="noopener">Pay deposit</a></li>
+        <li><span>Couples Appointment, 2 hr</span><b>$87.50</b><a class="btn solid" href="https://buy.stripe.com/fZu4gs5z5f0bg5u2BifIs03" target="_blank" rel="noopener">Pay deposit</a></li>
         <li><span>Family Lesson, 2 hr</span><b>$92.50</b><a class="btn solid" href="https://buy.stripe.com/3cIdR2gdJf0b2eEek0fIs04" target="_blank" rel="noopener">Pay deposit</a></li>
-        <li><span>Small Group Lesson, 2 hr (per student)</span><b>$37.50</b><a class="btn solid" href="https://buy.stripe.com/7sYeV64v19FR9H65NufIs05" target="_blank" rel="noopener">Pay deposit</a></li>
-        <li><span>4-Lesson Package</span><b>$120.00</b><a class="btn solid" href="https://buy.stripe.com/aFa6oAgdJ7xJ9H6fo4fIs06" target="_blank" rel="noopener">Pay deposit</a></li>
+        <li><span>Small Group, 2 hr (per student)</span><b>$37.50</b><a class="btn solid" href="https://buy.stripe.com/7sYeV64v19FR9H65NufIs05" target="_blank" rel="noopener">Pay deposit</a></li>
+        <li><span>Continuing Education Package (four 1-hr sessions)</span><b>$120.00</b><a class="btn solid" href="https://buy.stripe.com/aFa6oAgdJ7xJ9H6fo4fIs06" target="_blank" rel="noopener">Pay deposit</a></li>
       </ul>
       <small>Secure card checkout by Stripe. Prefer Venmo or another way to pay? Just ask.</small>
     </div>
@@ -183,10 +207,19 @@ nav .links a[aria-current]{color:var(--brl)}
 <footer>
   <div class="cz">Training | Education | Consulting | Readiness</div>
   <p>© <span id="yr">2026</span> Krause Training and Consulting · Summerville, SC · Christian-owned · <a href="tel:+18439007739">(843) 900-7739</a> · <a href="mailto:info@krausetraining.net">info@krausetraining.net</a></p>
-  <p>Krause Training and Consulting is an independent business. It is not affiliated with, endorsed by, or representing any range, retailer, manufacturer or government agency. Lessons are held at a host facility under its rules and waivers. KTC classes are not a South Carolina concealed weapons permit (CWP) course. Ammunition not included.</p>
+  <p>Krause Training and Consulting is an independent business. It is not affiliated with, endorsed by, or representing any range, retailer, manufacturer or government agency. Range lessons are held at a host facility under its rules and waivers. KTC classes are not a South Carolina concealed weapons permit (CWP) course. Ammunition not included.</p>
 </footer>
 <script>
 document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+<div class="callbar" aria-label="Call or text"><a class="call" href="tel:+18439007739">Call (843) 900-7739</a><a class="text" href="sms:+18439007739">Text me</a></div>
+<script>
+(function(){
+var n=document.querySelector('nav'),b=n&&n.querySelector('.menu');
+if(b){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+n.querySelectorAll('.links a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false')})});}
+if(new Date()>=new Date('2027-01-01T00:00:00-05:00'))document.querySelectorAll('.ann-t').forEach(function(e){e.textContent='Now booking private lessons in Summerville and nearby.'});
+})();
 </script>
 </body>
 </html>
