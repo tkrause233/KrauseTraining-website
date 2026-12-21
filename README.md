@@ -6,6 +6,9 @@ Website for Krause Training and Consulting. A plain static site (no build step),
 - `index.html` – home page (text, prices, styles, request form)
 - `classes.html` – what each class includes
 - `deposit.html` – deposit payment links
+- `intake.html` – student intake form (kept out of search)
+- `terms.html` – full booking, payment, cancellation and discount terms
+- `privacy.html` – what the forms collect and how it is used
 - `logo.jpg`, `favicon.png`, `apple-touch-icon.png` – shield logo
 - `CNAME` – tells GitHub Pages to serve the site at krausetraining.net
 - `.nojekyll` – serve files as-is
